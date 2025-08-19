@@ -1,0 +1,63 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+  background: #EEAECA;
+   background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: #165a4f4f;
+}
+
+/* Button Styling */
+button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow:rgb(250, 171, 114);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Quote Styling */
+#quote {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  max-width: 600px;
+  text-align: center;
+  background-color: #ffffffbb;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.687);
+  transition: opacity 0.3s ease;
+}
+
+/* Responsive Typography */
+@media (max-width: 600px) {
+  button {
+    font-size: 1rem;
+    padding: 12px 24px;
+  }
+
+  #quote {
+    font-size: 1.2rem;
+    padding: 15px;
+  }
+}
